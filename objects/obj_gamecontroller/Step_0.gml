@@ -91,6 +91,7 @@ if (build_mode_active && preview_sprite != -1)
 var gui_w = display_get_gui_width();
 var gui_h = display_get_gui_height();
 
+<<<<<<< Updated upstream
 draw_set_alpha(1);
 draw_set_color(c_white);
 draw_set_halign(fa_left);
@@ -223,6 +224,9 @@ draw_text(
     box_x + 10, box_y + 132,
     "Hallway: $" + string(hallway_cost)
 );
+=======
+
+>>>>>>> Stashed changes
 
 
 

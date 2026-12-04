@@ -86,6 +86,7 @@ if (build_mode_active && preview_sprite != -1)
     draw_set_alpha(1);
     draw_set_color(c_white);
 }
+<<<<<<< Updated upstream
 /// MONEY, CLOCK, AND WEATHER
 var gui_w = display_get_gui_width();
 var gui_h = display_get_gui_height();
@@ -258,4 +259,6 @@ draw_set_alpha(1);
 draw_set_color(c_white);
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
+=======
+>>>>>>> Stashed changes
 
