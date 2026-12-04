@@ -10,6 +10,8 @@ global.maxHappiness = 100;
 draw_text_transformed(180, 60, string("Happiness: ") + string
 (global.Happiness), 1, 1, 0);
 
+
+
 draw_text_transformed(180, 100, string("Beans: ") + string
 (global.Beans), 1, 1, 0);
 
