@@ -9,8 +9,8 @@
   "name":"O_Slot",
   "overriddenProperties":[],
   "parent":{
-    "name":"Beantopia (Latest Build)",
-    "path":"Beantopia (Latest Build).yyp",
+    "name":"Assets",
+    "path":"folders/Assets.yy",
   },
   "parentObjectId":null,
   "persistent":false,

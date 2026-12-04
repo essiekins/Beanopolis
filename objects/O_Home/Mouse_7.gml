@@ -1,9 +1,9 @@
 
 
-// on release, tile should go back to opaque
 if (!is_placed){
     image_alpha = 1.0;
     is_placed = true;
+	
     // make sure it's placed on the right grid pos
     // unless it's 0,0 which means I never collided with any slot
     if (grid_x != 0 and grid_y != 0){
@@ -14,12 +14,10 @@ if (!is_placed){
 	else{
         instance_destroy()
     }
-}
 
-	global.Beans +=2; //+Beans default home pop
-	global.Purpose -=2; // demands per bean
-	global.Recreation -=2; //demands per bean
-	global.Health -=2;// needs 1 hospital bed per bean
-	
-	
-	
+}
+//Values for beans Home tile
+global.Beans +=2; //+Beans default home pop
+global.Purpose -=2; // demands per bean
+global.Recreation -=2; //demands per bean
+global.Health -=2;// needs 1 hospital bed per bean

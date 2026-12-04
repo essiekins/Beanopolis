@@ -19,6 +19,7 @@
   "height":128,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"432d71b1-ad78-45a5-97f0-0c43d7a9aad2","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"432d71b1-ad78-45a5-97f0-0c43d7a9aad2","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"2daf637e-4a97-4d89-916e-780e39c9c825","blendMode":0,"displayName":"default","isLocked":false,"name":"2daf637e-4a97-4d89-916e-780e39c9c825","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"S_Center_Icon",
