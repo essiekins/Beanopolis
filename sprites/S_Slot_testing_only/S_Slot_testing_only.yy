@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Beantopia (Latest Build)",
-    "path":"Beantopia (Latest Build).yyp",
+    "name":"Assets",
+    "path":"folders/Assets.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
