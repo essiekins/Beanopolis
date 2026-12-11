@@ -8,6 +8,10 @@ if (!is_placed){
     if (grid_x != 0 and grid_y != 0){
         x = grid_x^2; //takes 2 slots on the x
         y = grid_y^2; //takes 2 slots on the y
+		
+		//Center Values
+		global.Purpose +=20; // emploment slots
+		global.Unemployment -= 20;  //workers needed
     } 
 	//if not in slot, cancel tile placement/destroy held tile
 	else{
@@ -15,8 +19,6 @@ if (!is_placed){
         instance_destroy()
     }
 }
-	global.Purpose +=20; // emploment slots
-	global.Unemployment -= 20;  //workers needed
 	
 	
 	

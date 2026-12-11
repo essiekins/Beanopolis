@@ -7,11 +7,14 @@ if (!is_placed){
     if (grid_x != 0 and grid_y != 0){
         x = grid_x;
         y = grid_y;
+		
+		//add this value when placed
+		global.Recreation +=20; //Beans capacity
+		
     } 
 	//if not in slot, cancel tile placement/destroy held tile
 	else{
         instance_destroy()
     }
-	//add this value when placed
-	global.Recreation +=20; //Beans capacity
+
 }
