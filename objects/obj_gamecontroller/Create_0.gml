@@ -54,3 +54,5 @@ occupied = false;
 
 // Bulldoze Settings 
 bulldoze_mode = false;
+
+audio_play_sound(Main_Background, 100, false);
