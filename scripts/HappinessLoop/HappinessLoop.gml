@@ -10,6 +10,7 @@ global.Health = 0; //Health
 global.Happiness= 0; //Current happiness
 global.maxHappiness = 100; //Start Happiness
 global.Beans = 0; //starting beans
+global.Unemployment=0; //beans needed at Purpose Centers
 
 //==== OBJECT VALUES ====
 /*Each object will add or substract from Happiness, these are the demands the Beans or 
@@ -21,6 +22,7 @@ function O_Home(){
 	global.Beans +=2; //+Beans default home pop
 	global.Purpose -=2; // demands per bean
 	global.Recreation -=2; //demands per bean
+	
 }
 //====PARK====
 function O_Park(){
