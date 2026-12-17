@@ -18,6 +18,7 @@
     {"name":"O_game_over_text","order":2,"path":"objects/O_game_over_text/O_game_over_text.yy",},
     {"name":"O_game_over","order":1,"path":"objects/O_game_over/O_game_over.yy",},
     {"name":"O_Slot","order":2,"path":"objects/O_Slot/O_Slot.yy",},
+    {"name":"Home_Upgrade","order":1,"path":"particles/Home_Upgrade/Home_Upgrade.yy",},
     {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
     {"name":"S_Center_Icon","order":4,"path":"sprites/S_Center_Icon/S_Center_Icon.yy",},
     {"name":"S_Cursor","order":3,"path":"sprites/S_Cursor/S_Cursor.yy",},

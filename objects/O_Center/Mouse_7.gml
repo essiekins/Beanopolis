@@ -1,4 +1,4 @@
-
+/* CENTER TILES PLACEMENT AND VALUES */
 // on release, tile should go back to opaque
 if (!is_placed){
     image_alpha = 1.0;

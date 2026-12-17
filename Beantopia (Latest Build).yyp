@@ -60,6 +60,7 @@
     {"id":{"name":"obj_hallway","path":"objects/obj_hallway/obj_hallway.yy",},},
     {"id":{"name":"Tile_SideBar_Container","path":"objects/Tile_SideBar_Container/Tile_SideBar_Container.yy",},},
     {"id":{"name":"Home_Bean_Spawn","path":"particles/Home_Bean_Spawn/Home_Bean_Spawn.yy",},},
+    {"id":{"name":"Home_Upgrade","path":"particles/Home_Upgrade/Home_Upgrade.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
     {"id":{"name":"HappinessLoop","path":"scripts/HappinessLoop/HappinessLoop.yy",},},
