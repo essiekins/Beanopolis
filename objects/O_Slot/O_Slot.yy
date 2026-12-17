@@ -9,8 +9,8 @@
   "name":"O_Slot",
   "overriddenProperties":[],
   "parent":{
-    "name":"Beantopia (Esther's game)",
-    "path":"Beantopia (Esther's game).yyp",
+    "name":"Assets",
+    "path":"folders/Assets.yy",
   },
   "parentObjectId":null,
   "persistent":false,

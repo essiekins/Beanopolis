@@ -8,6 +8,12 @@ if (!is_placed){
     if (grid_x != 0 and grid_y != 0){
         x = grid_x;
         y = grid_y;
+		audio_play_sound(Tile_place, 50, false);
+		
+		//Hospital values
+		global.Health += 16; // 16 patients
+		global.Purpose += 6; //8 available jobs
+		
     } 
 	//if not in slot, cancel tile placement/destroy held tile
 	else{
@@ -15,7 +21,3 @@ if (!is_placed){
     }
 }
 
-//if (!is_placed == true){
-	global.Health += 16; // 16 patients
-	global.Purpose += 6; //8 available jobs
-//}
