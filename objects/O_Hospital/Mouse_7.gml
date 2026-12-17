@@ -1,4 +1,4 @@
-
+/* HOSPITAL TILES PLACEMENT AND VALUES */
 // on release, tile should go back to opaque
 if (!is_placed){
     image_alpha = 1.0;
@@ -18,5 +18,11 @@ if (!is_placed){
 	else{
         instance_destroy()
     }
-}
+}	
+	//Population growth when abbove 60 Happiness
+		if (global.Happiness >= 60){
+			global.Beans +=2;
+			global.Unemplyment +=1;//fill a center slot
+		}
+
 

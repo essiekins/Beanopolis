@@ -53,6 +53,9 @@ if (bulldoze_mode)
                 instance_destroy();
             }
 
+audio_play_sound(Bulldoze, 50, false);
+audio_sound_gain(Bulldoze, 3.5, 0);
+
             // Stop checking after destroying one building
             break;
         }
